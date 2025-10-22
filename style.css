@@ -12,7 +12,7 @@ li {
 }
 
 a {
-     color: paleturquoise
+     color: darkorchid
 }
 
 #underline {
@@ -24,4 +24,7 @@ a {
 .favs {
      color: cadetblue;
      font-weight: bold;
+}
+h1 {
+     color:darkcyan
 }
